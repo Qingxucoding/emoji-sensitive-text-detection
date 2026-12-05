@@ -1,0 +1,12 @@
+beautifulsoup4==4.13.4
+gensim==4.3.3
+imbalanced_learn
+imblearn==0.0
+numpy
+pandas==2.2.3
+pypinyin==0.54.0
+scikit_learn==1.6.1
+sentence_transformers==4.1.0
+setuptools==75.1.0
+torch==2.3.0
+tqdm==4.67.1
